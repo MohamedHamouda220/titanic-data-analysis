@@ -4,6 +4,10 @@ End-to-end analysis of the Kaggle Titanic dataset — cleaning and exploratory a
 
 **Result:** Logistic Regression reached **80.4% accuracy** and **0.741 F1** on the held-out test set, outperforming Random Forest on all four metrics.
 
+<img src="Dashboard_photo.png" width="900" alt="Titanic Power BI dashboard">
+
+<p align="center"><i>The Power BI dashboard built on the cleaned dataset — full detail <a href="#power-bi-dashboard">below</a>.</i></p>
+
 ---
 
 ## Table of Contents
